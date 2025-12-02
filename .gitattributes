@@ -1,2 +1,10 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+    </head>
+    <body>
+        <h1> Primeiro projeto com Git</h1>        
+	<img src ="imagem/git-logo.png" alt = "Logotipo do Git"
+    </body>
+</html>
